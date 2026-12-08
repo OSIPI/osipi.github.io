@@ -49,7 +49,7 @@ OSIPI is led by a management team of 4 members (past chair, chair, co-chair, sec
 | --- | --- |
 | Jan Petr | Chair |
 | Lena Vaclavu | Co-chair |
-| Oliver Gurney Champion | Secretary |
+| Oliver Gurney-Champion | Secretary |
 | Ben Dickie | Past-chair |
 
 !!! note "Past chairs"
